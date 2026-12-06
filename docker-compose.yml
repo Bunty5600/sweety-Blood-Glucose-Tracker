@@ -1,0 +1,16 @@
+services:
+  sweety-db:
+    image: postgres:16
+    container_name: sweety-db
+    environment:
+      POSTGRES_USER: sweety
+      POSTGRES_PASSWORD: sweety_pass
+      POSTGRES_DB: sweety
+    ports:
+      - "5433:5432"
+    volumes:
+      - sweety_data:/var/lib/postgresql/data
+      - ./docker/init-test-db.sql:/docker-entrypoint-initdb.d/init-test-db.sql:ro
+
+volumes:
+  sweety_data:
