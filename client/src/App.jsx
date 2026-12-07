@@ -1,4 +1,5 @@
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { useEffect } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Layout from './components/Layout.jsx';
 import ProtectedRoute from './components/ProtectedRoute.jsx';
 import PublicOnlyRoute from './components/PublicOnlyRoute.jsx';
@@ -10,10 +11,28 @@ import Readings from './pages/Readings.jsx';
 import Register from './pages/Register.jsx';
 import Reports from './pages/Reports.jsx';
 
+function DocumentTitle() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const titles = {
+      '/login': 'Log in',
+      '/register': 'Create an account',
+      '/dashboard': 'Dashboard',
+      '/readings': 'Readings',
+      '/reports': 'Reports',
+    };
+    document.title = `${titles[pathname] ?? (pathname === '/' ? 'Dashboard' : 'Not found')} | Sweety`;
+  }, [pathname]);
+
+  return null;
+}
+
 export default function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+      <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+        <DocumentTitle />
         <Routes>
           <Route element={<PublicOnlyRoute />}>
             <Route path="/login" element={<Login />} />

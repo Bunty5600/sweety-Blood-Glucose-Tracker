@@ -75,6 +75,11 @@ button:disabled {
   opacity: 0.6;
 }
 
+:focus-visible {
+  outline: 3px solid #34d399;
+  outline-offset: 2px;
+}
+
 .field {
   display: grid;
   gap: 0.4rem;
