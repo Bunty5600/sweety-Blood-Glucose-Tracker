@@ -40,7 +40,6 @@ Sweety is a private, full-stack tracker for recording and reviewing blood glucos
 ├── docs/
 │   ├── screenshots/
 │   ├── DEMO_SCRIPT.md
-│   └── SUBMISSION_EMAIL.md
 ├── server/
 │   ├── prisma/               # Schema, migration, seed script
 │   ├── src/                  # Routes, controllers, services, validators
