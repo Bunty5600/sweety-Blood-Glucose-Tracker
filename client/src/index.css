@@ -30,3 +30,68 @@ input,
 select {
   -webkit-tap-highlight-color: transparent;
 }
+
+button,
+a,
+input,
+select {
+  outline-color: #059669;
+}
+
+.button-primary,
+.button-secondary {
+  align-items: center;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 0.9rem;
+  font-weight: 600;
+  justify-content: center;
+  min-height: 2.6rem;
+  padding: 0.55rem 1rem;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.button-primary {
+  background: #047857;
+  color: white;
+}
+
+.button-primary:hover:not(:disabled) {
+  background: #065f46;
+}
+
+.button-secondary {
+  background: #f1f5f2;
+  color: #33423a;
+}
+
+.button-secondary:hover:not(:disabled) {
+  background: #e3ebe5;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.field label {
+  color: #33423a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  background: white;
+  border: 1px solid #cbd5cf;
+  border-radius: 0.55rem;
+  min-height: 2.8rem;
+  padding: 0.55rem 0.75rem;
+  width: 100%;
+}
