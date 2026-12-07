@@ -2,6 +2,7 @@ const {
   firstOfMonth,
   isFuture,
   isValidDateString,
+  previousDayString,
   previousMonthRange,
   toDbDate,
 } = require('../src/utils/dates');
@@ -34,6 +35,15 @@ describe('date helpers', () => {
 
   test('returns the first day of the month', () => {
     expect(firstOfMonth('2026-10-15')).toBe('2026-10-01');
+  });
+
+  test.each([
+    ['2026-06-02', '2026-06-01'],
+    ['2026-06-01', '2026-05-31'],
+    ['2028-03-01', '2028-02-29'],
+    ['2027-01-01', '2026-12-31'],
+  ])('returns the day before %s', (date, previousDay) => {
+    expect(previousDayString(date)).toBe(previousDay);
   });
 
   test('converts a date string to UTC midnight', () => {

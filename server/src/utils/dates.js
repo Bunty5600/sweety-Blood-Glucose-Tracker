@@ -49,6 +49,15 @@ function previousMonthRange(dateStr) {
   };
 }
 
+function previousDayString(dateStr) {
+  const day = Number(dateStr.slice(8, 10));
+  if (day > 1) {
+    return `${dateStr.slice(0, 8)}${String(day - 1).padStart(2, '0')}`;
+  }
+
+  return previousMonthRange(dateStr).end;
+}
+
 function toDbDate(dateStr) {
   return new Date(`${dateStr}T00:00:00.000Z`);
 }
@@ -57,6 +66,7 @@ module.exports = {
   firstOfMonth,
   isFuture,
   isValidDateString,
+  previousDayString,
   previousMonthRange,
   toDbDate,
   todayString,

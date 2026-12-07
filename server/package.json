@@ -9,7 +9,8 @@
     "pretest": "node scripts/migrate-test-db.js",
     "test": "jest --runInBand",
     "prisma:migrate": "prisma migrate dev",
-    "prisma:generate": "prisma generate"
+    "prisma:generate": "prisma generate",
+    "seed": "node prisma/seed.js"
   },
   "keywords": [],
   "author": "",
