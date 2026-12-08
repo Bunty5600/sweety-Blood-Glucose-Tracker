@@ -272,7 +272,7 @@ Screenshots belong in [`docs/screenshots/`](docs/screenshots/). Capture these se
 6. Month-to-date report with chart — [`06-month-to-date-chart.png`](docs/screenshots/06-month-to-date-chart.png)
 7. Previous-month report — [`07-previous-month.png`](docs/screenshots/07-previous-month.png)
 
-Demo video: [Replace with the recorded demo video link](https://example.com/replace-with-demo-video).
+Demo video:https://drive.google.com/file/d/1BTsJpTqpvFI1-__Zs2GV6F8QgUGhkTU7/view?usp=sharing
 
 ## Notes
 
